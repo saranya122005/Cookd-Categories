@@ -1,0 +1,327 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Header */
+.header {
+    background-color: orange;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+/* Main section */
+.container {
+    padding: 30px;
+}
+
+.container h2 {
+    margin-bottom: 20px;
+}
+
+/* Cards layout */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 50px;
+}
+
+
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.card h3 {
+    padding: 15px;
+}
+.card1{
+    height: 2.8rem;
+}
+/* Page */
+body {
+    background-color: #f7f7f7;
+    padding: 20px;
+}
+
+/* Title row */
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.title-row h2 {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+
+.view-all {
+    color: orange;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* List container */
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Card */
+.card {
+    background-color:orange;
+    display:flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 12px;
+
+}
+
+/* Image */
+.card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+/* Text */
+.card-text h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}.container {
+    padding: 30px;
+}
+
+.container h2 {
+    margin-bottom: 20px;
+}
+
+/* Cards layout */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 50px;
+}
+card img {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.card h3 {
+    padding: 15px;
+}
+.card1{
+    height: 2.8rem;
+}
+/* Page */
+body {
+    background-color: #f7f7f7;
+    padding: 20px;
+}
+
+
+/* Title row */
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.title-row h2 {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+
+                                                                                                                                                                                                                                                                             
+.card-text p {
+    font-size: 14px;
+    color:rgb(247, 81, 21);
+    gap: 30px;
+}
+
+
+/* Page body */
+body {
+    background-color:white;
+    padding: 20px;
+    
+}
+
+/* Page title */
+.page-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* Grid container */
+.mixes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 2fr));
+    gap: 30px;
+}
+
+/* Card */
+.mix-card {
+    text-align: center;
+}
+
+
+
+/* Body */
+body {
+    background-color: #ffffff;
+    padding-bottom: 80px;
+}
+
+/* Search bar */
+.search-bar {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    gap: 20px;
+    color: #ff6f00;
+    
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 35px;
+    border: none;
+background-color: #f7f7f7;
+    color: #ff6f00;
+
+}
+
+.profile {
+    font-size: 12px;
+}
+
+/* Section header */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+.section-header h2 {
+    font-size: 18px;
+}
+
+.explore {
+    color: #ff6f00;
+    font-size: 34px;
+}
+
+/* Card row */
+.card-row {
+    display: flex;
+    gap: 15px;
+    padding: 10px 15px;
+    overflow-x: auto;
+}
+
+/* Food card */
+.food-card {
+     width: 200px;
+    height: 100px;
+    border-radius: 20%;
+    
+
+}
+
+.food-card img {
+    width: 50%;
+    border-radius: 25px;
+}
+
+
+
+
+/* Bottom navigation */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color:  #ff6f00;
+    color: white;
+}
+
+
+
+/* Footer */
+.footer {
+    background-color: #f2f2f2;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+
+
+
+
+.cuisines h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.cuisine-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 30px;
+    max-width: 900px;
+}
+
+.cuisine-card {
+    text-align: center;
+}
+
+.cuisine-card img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    background:  #ff6f00 ;
+    padding: 10px;
+}
+
+.cuisine-card p {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 500;
+}
